@@ -476,3 +476,195 @@ body{
         padding: 0 20px;
     }
 }
+
+
+
+
+
+
+
+@media (max-width:1024px){
+
+    .navbar{
+        padding:20px;
+        flex-wrap:wrap;
+        gap:20px;
+    }
+
+    .search-box{
+        width:100%;
+    }
+
+    .cards,
+    .hotel-container,
+    .hotel-container1{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    .locations{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .footer-container{
+        grid-template-columns:repeat(2,1fr);
+        gap:40px;
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    /* Navbar */
+
+    .navbar{
+        flex-direction:column;
+        align-items:flex-start;
+        padding:20px;
+    }
+
+    .nav-links{
+        width:100%;
+        justify-content:space-between;
+        gap:15px;
+        flex-wrap:wrap;
+    }
+
+    .nav-right{
+        width:100%;
+        justify-content:space-between;
+    }
+
+    /* Search */
+
+    .search-box{
+        width:100%;
+        border-radius:20px;
+        flex-direction:column;
+        align-items:stretch;
+        gap:15px;
+        padding:20px;
+    }
+
+    .search-item{
+        border-bottom:1px solid #ddd;
+        padding:10px 0;
+    }
+
+    .search-btn{
+        width:100%;
+        border-radius:10px;
+        height:50px;
+    }
+
+    /* Listings */
+
+    .cards,
+    .hotel-container,
+    .hotel-container1{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .card,
+    .hotel-card,
+    .hotel-card1{
+        width:100%;
+    }
+
+    .card img,
+    .hotel-card img,
+    .hotel-card1 img{
+        height:230px;
+    }
+
+    .section-header,
+    .section-header1{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .slider-buttons{
+        align-self:flex-end;
+    }
+
+    /* Future Getaways */
+
+    .future-getaways{
+        padding:20px;
+    }
+
+    .locations{
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    /* Footer */
+
+    .footer-container{
+        grid-template-columns:1fr;
+        gap:30px;
+        padding:20px;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .left-side,
+    .right-side{
+        flex-wrap:wrap;
+    }
+
+}
+
+
+@media (max-width:480px){
+
+    .logo{
+        font-size:28px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .nav-right{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .search-section{
+        padding:15px;
+    }
+
+    .listing-section,
+    .hotel-section,
+    .hotel-section1,
+    .future-getaways{
+        padding:15px;
+    }
+
+    .locations{
+        grid-template-columns:1fr;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    .card h3,
+    .hotel-card h3,
+    .hotel-card1 h3{
+        font-size:16px;
+    }
+
+}
